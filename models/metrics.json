@@ -1,0 +1,220 @@
+{
+  "trained_at": "2026-11-30T08:10:25.888142+00:00",
+  "best_model": "Calibrated LinearSVC",
+  "dataset_size": 330,
+  "label_distribution": {
+    "positive": 165,
+    "negative": 165
+  },
+  "train_samples": 264,
+  "test_samples": 66,
+  "best_metrics": {
+    "holdout_accuracy": 92.42,
+    "holdout_f1": 92.42,
+    "holdout_precision": 92.46,
+    "holdout_recall": 92.42,
+    "cv_accuracy": 93.03,
+    "cv_f1": 93.03,
+    "confusion_matrix": [
+      [
+        31,
+        2
+      ],
+      [
+        3,
+        30
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.9375,
+        "recall": 0.9090909090909091,
+        "f1-score": 0.9230769230769231,
+        "support": 33.0
+      },
+      "positive": {
+        "precision": 0.9117647058823529,
+        "recall": 0.9393939393939394,
+        "f1-score": 0.9253731343283582,
+        "support": 33.0
+      },
+      "accuracy": 0.9242424242424242,
+      "macro avg": {
+        "precision": 0.9246323529411764,
+        "recall": 0.9242424242424243,
+        "f1-score": 0.9242250287026407,
+        "support": 66.0
+      },
+      "weighted avg": {
+        "precision": 0.9246323529411764,
+        "recall": 0.9242424242424242,
+        "f1-score": 0.9242250287026407,
+        "support": 66.0
+      }
+    }
+  },
+  "benchmarks": [
+    {
+      "model": "Logistic Regression",
+      "cv_accuracy": 93.03,
+      "cv_f1": 93.03,
+      "holdout_accuracy": 90.91,
+      "holdout_f1": 90.91,
+      "holdout_precision": 90.91,
+      "holdout_recall": 90.91
+    },
+    {
+      "model": "Calibrated LinearSVC",
+      "cv_accuracy": 93.03,
+      "cv_f1": 93.03,
+      "holdout_accuracy": 92.42,
+      "holdout_f1": 92.42,
+      "holdout_precision": 92.46,
+      "holdout_recall": 92.42
+    },
+    {
+      "model": "Random Forest",
+      "cv_accuracy": 92.73,
+      "cv_f1": 92.72,
+      "holdout_accuracy": 92.42,
+      "holdout_f1": 92.42,
+      "holdout_precision": 92.46,
+      "holdout_recall": 92.42
+    },
+    {
+      "model": "Complement Naive Bayes",
+      "cv_accuracy": 85.15,
+      "cv_f1": 85.14,
+      "holdout_accuracy": 87.88,
+      "holdout_f1": 87.83,
+      "holdout_precision": 88.44,
+      "holdout_recall": 87.88
+    }
+  ],
+  "top_features": {
+    "positive": [
+      {
+        "term": "super",
+        "weight": 0.2431
+      },
+      {
+        "term": "eh aagala smooth",
+        "weight": 0.2333
+      },
+      {
+        "term": "crash eh",
+        "weight": 0.2333
+      },
+      {
+        "term": "aagala smooth",
+        "weight": 0.2333
+      },
+      {
+        "term": "crash eh aagala",
+        "weight": 0.2333
+      },
+      {
+        "term": "software",
+        "weight": 0.2333
+      },
+      {
+        "term": "software crash eh",
+        "weight": 0.2333
+      },
+      {
+        "term": "software crash",
+        "weight": 0.2333
+      },
+      {
+        "term": "smooth",
+        "weight": 0.2241
+      },
+      {
+        "term": "ku",
+        "weight": 0.2137
+      },
+      {
+        "term": "crash",
+        "weight": 0.1924
+      },
+      {
+        "term": "quick",
+        "weight": 0.1898
+      },
+      {
+        "term": "quick ah",
+        "weight": 0.1898
+      },
+      {
+        "term": "pakka",
+        "weight": 0.1808
+      },
+      {
+        "term": "nu nenachen aana",
+        "weight": 0.1807
+      }
+    ],
+    "negative": [
+      {
+        "term": "maari",
+        "weight": 0.413
+      },
+      {
+        "term": "illa",
+        "weight": 0.2995
+      },
+      {
+        "term": "vera",
+        "weight": 0.244
+      },
+      {
+        "term": "padam pakalam",
+        "weight": 0.2166
+      },
+      {
+        "term": "ithuku vera padam",
+        "weight": 0.2166
+      },
+      {
+        "term": "ithuku",
+        "weight": 0.2166
+      },
+      {
+        "term": "vera padam pakalam",
+        "weight": 0.2166
+      },
+      {
+        "term": "pakalam",
+        "weight": 0.2166
+      },
+      {
+        "term": "ithuku vera",
+        "weight": 0.2166
+      },
+      {
+        "term": "vera padam",
+        "weight": 0.2166
+      },
+      {
+        "term": "real",
+        "weight": 0.1893
+      },
+      {
+        "term": "oru maari real",
+        "weight": 0.1893
+      },
+      {
+        "term": "real la",
+        "weight": 0.1893
+      },
+      {
+        "term": "oru maari",
+        "weight": 0.1893
+      },
+      {
+        "term": "product photo la",
+        "weight": 0.1893
+      }
+    ]
+  }
+}
